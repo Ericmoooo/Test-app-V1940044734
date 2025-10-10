@@ -21,7 +21,7 @@ async function initializeAWSCredentials(): Promise<void> {
 function setupRoutes(): void {
     // Health check route
     app.get('/health', (_req, res) => {
-        res.status(200).json({ status: 'OK', timestamp: new Date().toISOString() })
+        res.status(200).json({ status: 'OK!!', timestamp: new Date().toISOString() })
     })
 
     // Default route
